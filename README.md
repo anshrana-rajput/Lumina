@@ -25,9 +25,5 @@ Real-time **voice + vision** mentor for **whiteboards, circuits, and live code**
 3. Open `http://localhost:5173`, plug in headphones (prevents speaker-to-mic echo), and click **Start Live Session**.
 
 ---
-
-## MLH Hack Days LPU Submission Copy (Ready to Paste)
-
-- **Project Name**: Lumina Live Copilot
 - **Technologies Used**: `React 19`, `TypeScript`, `Vite`, `Node.js`, `Express`, `Web Audio API (AudioWorklet)`, `HTML5 Canvas`, `MediaDevices (getUserMedia / getDisplayMedia)`, `@google/genai`
 - **AI Your Project Calls**: `Google Gemini Live API` (`gemini-3.8-live`, `gemini-3.8-live-extended-thinking`), `Ephemeral Auth Tokens`, `Non-Blocking Function Calling`, `Input & Output Audio Transcription`
